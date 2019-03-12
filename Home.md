@@ -5,7 +5,6 @@
 ### The Main Page or home would be like this one: 
 
 ![](https://github.com/AshickAreafin/Online-Banking-Management-System/blob/master/9.png)![]
-
 ### If User forget password then the Change Password Interface:
 (https://github.com/AshickAreafin/Online-Banking-Management-System/blob/master/8.png)![]
 
