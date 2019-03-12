@@ -7,6 +7,10 @@ The Traditional way of maintaining details of a user in a bank was to enter the 
  
 This project gives real life understanding of Online banking and activities performed by various roles. Here we will provide an automation for banking system which will be totally online. The Online banking management project captures activities performed by different roles in real life banking which provides the enhanced technology for maintaining the required information up to date. Which results in efficiency.
 
+
+***
+
+
 ### These are some samples of the User Interface Design of our developed system. 
 
 ### 1. The Main Page or home would be like this one: 
