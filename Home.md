@@ -52,7 +52,7 @@ _The details of our system coming soon._
 ***
 
 **System developed by:**
-* Abdullah Al Nayeem
+* [Abdullah Al Nayeem](https://www.linkedin.com/in/abdullah-45/)
 * Saiful Islam Badol
 * Ashick Areafin
 * Mohammad Yeamin Alam
