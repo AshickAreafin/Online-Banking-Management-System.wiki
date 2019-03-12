@@ -48,3 +48,15 @@ This project gives real life understanding of Online banking and activities perf
 _The details of our system coming soon._
 
 
+
+***
+
+**System developed by:**
+* Abdullah Al Nayeem
+* Saiful Islam Badol
+* Ashick Areafin
+* Mohammad Yeamin Alam
+
+
+
+***
