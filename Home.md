@@ -43,10 +43,10 @@ This project gives real life understanding of Online banking and activities perf
 ![](https://github.com/AshickAreafin/Online-Banking-Management-System/blob/master/1.png)
 
 
+***
 
 
 _The details of our system coming soon._
-
 
 
 ***
