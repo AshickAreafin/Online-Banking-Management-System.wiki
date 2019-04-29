@@ -125,12 +125,12 @@ For styles that contain only a statement, in order to facilitate legibility and 
 Shorthand property declarations
 In the need to explicitly set the value of all cases, we should try to limit the use of shorthand property declarations. Situation commonly abused shorthand property declared as follows:
 
-1.	padding
-2.	margin
-3.	font
-4.	background
-5.	border
-6.	border-radius
+1.	Padding
+2.	Margin
+3.	Font
+4.	Background
+5.	Border
+6.	Border-radius
 
 In most cases, we do not need to specify all values for the attribute declaration abbreviated form. For example, HTML heading elements only on the set top and bottom margins value, therefore, when necessary, just covering these two values can be. Excessive use the short form of the property declaration can lead to confusing code, property value and would bring unnecessary overlap causing unexpected side effects.
 
