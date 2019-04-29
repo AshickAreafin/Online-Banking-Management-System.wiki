@@ -1,3 +1,22 @@
+Skip to content
+ 
+Search or jump to…
+
+Pull requests
+Issues
+Marketplace
+Explore
+ 
+@nayeemkhan7 
+1
+1 2 AshickAreafin/Online-Banking-Management-System
+ Code  Issues 0  Pull requests 1  Projects 0  Wiki  Insights
+Editing Coding Standard
+ 
+Coding Standard
+ 
+    
+Edit mode:  
 # Bootstrap Coding Standard
 # Bootstrap:
 Bootstrap is a front-end framework for rapid development of Web applications and Web sites. Bootstrap is based on HTML, CSS, JAVASCRIPT's.
@@ -161,3 +180,18 @@ The code is written and maintained by the people. Please make sure that your cod
 •	If more than one CSS file, in the form of spin-off assembly rather than the page, because the page will be reorganized, and the assembly will be moved.
 
 
+
+Edit message
+Write a small message here explaining this change. (Optional)
+© 2019 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Help
+Contact GitHub
+Pricing
+API
+Training
+Blog
+About
