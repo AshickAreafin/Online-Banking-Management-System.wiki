@@ -39,12 +39,12 @@ I.	With two spaces instead of tabs (tab) - This is the only way to ensure a cons
 II.	Nested elements should be indented once (i.e. two spaces).
 III.	For the definition of property, make sure that all use double quotes, never use single quotes.
 IV.	Do not self-closing (self-closing) element tail add a slash - clearly stated that this is optional.
-V.	Do not omit optional end tag (closing tag) (for example, or </body>).
+V.	Do not omit optional end tag
 
-# HTML5 Document type
+### HTML5 Document type
 For each of the first line of HTML pages Add a standard mode (standard mode) statement, this can ensure that you have a consistent display in each browser.
 
-# Structure:   
+## Structure:   
  <!DOCTYPE html>
 <html>
   <head>
