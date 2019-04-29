@@ -1,19 +1,6 @@
-Skip to content
- 
-Search or jump to…
 
-Pull requests
-Issues
-Marketplace
-Explore
  
-@nayeemkhan7 
-1
-1 2 AshickAreafin/Online-Banking-Management-System
- Code  Issues 0  Pull requests 1  Projects 0  Wiki  Insights
-Editing Coding Standard
- 
-Coding Standard
+# Coding Standard
  
     
 Edit mode:  
@@ -46,13 +33,13 @@ Bootstrap is a front-end framework for rapid development of Web applications and
 
 
 # Bootstrap HTML coding Standard
-# grammar
+# Grammar
 
 I.	With two spaces instead of tabs (tab) - This is the only way to ensure a consistent approach to show in all environments.
 II.	Nested elements should be indented once (i.e. two spaces).
 III.	For the definition of property, make sure that all use double quotes, never use single quotes.
 IV.	Do not self-closing (self-closing) element tail add a slash - clearly stated that this is optional.
-V.	Do not omit optional end tag (closing tag) (for example, </li> or </body>).
+V.	Do not omit optional end tag (closing tag) (for example, or </body>).
 
 # HTML5 Document type
 For each of the first line of HTML pages Add a standard mode (standard mode) statement, this can ensure that you have a consistent display in each browser.
