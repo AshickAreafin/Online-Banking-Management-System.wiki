@@ -143,8 +143,8 @@ Avoid unnecessary nesting. This is because although you can use the nest, but th
 Note
 
 The code is written and maintained by the people. Please make sure that your code can be self-describing, well-commented and easy to understand others. Good code comments can convey context and purpose of the code. Do not simply reiterate component or class name.
-# class name
-•	class names can appear only lowercase characters and dashes (dashe) (not underlined, nor hump nomenclature). Dash should be used for the relevant class named (like namespaces) (for example, .btn and .btn-danger ).
+# Class name
+•	Class names can appear only lowercase characters and dashes (dashe) (not underlined, nor hump nomenclature). Dash should be used for the relevant class named (like namespaces) (for example, .btn and .btn-danger ).
 •	Avoid excessive arbitrary shorthand. .btn representatives button, but .s not express any meaning.
 •	class name should be as short and clear meaning.
 •	Use meaningful names. Organized or purposeful use of the name, do not use expressions (presentational) name.
@@ -168,17 +168,3 @@ The code is written and maintained by the people. Please make sure that your cod
 
 
 
-Edit message
-Write a small message here explaining this change. (Optional)
-© 2019 GitHub, Inc.
-Terms
-Privacy
-Security
-Status
-Help
-Contact GitHub
-Pricing
-API
-Training
-Blog
-About
