@@ -17,7 +17,7 @@ Bootstrap is a front-end framework for rapid development of Web applications and
 •	It is open source.
 
 ## Bootstrap package contents
-•	# The basic structure: Bootstrap provides the basic structure of the link style background with a grid system. This will be explained in detail Bootstrap basic moiety.
+•	The basic structure: Bootstrap provides the basic structure of the link style background with a grid system. This will be explained in detail Bootstrap basic moiety.
 •	# CSS: Bootstrap comes with the following features:
 1.	 Global CSS settings, 
 2.	Define the basic HTML element styles,
