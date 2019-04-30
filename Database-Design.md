@@ -1,3 +1,4 @@
-![](https://github.com/AshickAreafin/Online-Banking-Management-System/blob/master/1NF_2NF_3NF.docx)Welcome!!!
+For view the Database design
+Go through::
 
-![](https://github.com/AshickAreafin/Online-Banking-Management-System/blob/master/2.png)
+https://github.com/AshickAreafin/Online-Banking-Management-System/blob/master/1NF_2NF_3NF.docx
